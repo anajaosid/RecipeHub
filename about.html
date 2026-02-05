@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - RecipeHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">🍳 RecipeHub</h1>
+            <div class="nav-right">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                    <li><a href="recipes.html#categories" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                </ul>
+                <form class="nav-search" action="recipes.html" method="get">
+                    <input type="search" name="q" placeholder="Search recipes..." aria-label="Search recipes">
+                    <button type="submit" aria-label="Search">🔍</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="about-section">
+        <div class="container">
+            <h2>About RecipeHub</h2>
+            
+            <div class="about-content">
+                <div class="about-card">
+                    <h3>Welcome to RecipeHub</h3>
+                    <p>
+                        RecipeHub is your go-to destination for simple, delicious recipes. We believe that great food 
+                        should be easy to make and enjoyable to share with friends and family. Our collection features 
+                        handpicked recipes that are perfect for any occasion, from refreshing summer drinks to impressive 
+                        appetizers that will wow your guests.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h3>Our Mission</h3>
+                    <p>
+                        We're passionate about making cooking accessible to everyone. Whether you're a beginner or 
+                        an experienced cook, our recipes are designed with clear instructions and easy-to-find ingredients. 
+                        We focus on quality, simplicity, and flavor in every recipe we share.
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-section">
+                <h2>Get In Touch</h2>
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h4>📧 Email</h4>
+                        <p><a href="mailto:anajaosidmichael99@gmail.com">anajaosidmichael99@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <h4>📱 Phone</h4>
+                        <p><a href="tel:09479757694">09479757694</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <h4>📍 Location</h4>
+                        <p>Pingkian basta school<br>Emilio Jacinto 2nd floor Comlab</p>
+                    </div>
+                    <div class="contact-card">
+                        <h4>🌐 Social Media</h4>
+                        <p>
+                            <a href="#">Instagram</a> | 
+                            <a href="#">Facebook</a> | 
+                            <a href="#">Twitter</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-section">
+                <h3>Send us a Message</h3>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 RecipeHub. All rights reserved.</p>
+    </footer>
+</body>
+</html>

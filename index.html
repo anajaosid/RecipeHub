@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeHub - Delicious Recipes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">🍳 RecipeHub</h1>
+            <div class="nav-right">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                    <li><a href="recipes.html#categories" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                </ul>
+                <form class="nav-search" action="recipes.html" method="get">
+                    <input type="search" name="q" placeholder="Search recipes..." aria-label="Search recipes">
+                    <button type="submit" aria-label="Search">🔍</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to RecipeHub</h2>
+            <p>Discover delicious recipes for refreshing drinks and tasty appetizers</p>
+            <a href="recipes.html" class="btn btn-primary">Explore Recipes</a>
+        </div>
+    </section>
+
+    <section class="featured">
+        <div class="container">
+            <h2>Featured Recipes</h2>
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <img src="laura-chouette-TecD-1MTMiE-unsplash.jpg" alt="Fresh lemonade in a glass with lemons" class="featured-image">
+                    <h3>Fresh Lemonade</h3>
+                    <p>Classic refreshing lemonade perfect for hot summer days</p>
+                </div>
+                <div class="featured-card">
+                    <img src="pigsinblanket.webp" alt="Golden pigs in a blanket appetizer" class="featured-image">
+                    <h3>Pigs in a Blanket</h3>
+                    <p>Delicious bite-sized treats to start your meal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recipes-highlight">
+        <div class="container">
+            <h2>Recipe Highlights</h2>
+            <div class="recipes-grid image-grid">
+                <figure class="recipe-image-card">
+                    <img src="annie-hatuanh-4kwf4Li08R0-unsplash.jpg" alt="Iced milk tea with tapioca pearls" class="recipe-image">
+                    <figcaption class="recipe-image-caption">
+                        <h3>Milk Tea</h3>
+                        <p>Sweet and creamy tea, perfect for any time of day.</p>
+                    </figcaption>
+                </figure>
+                <figure class="recipe-image-card">
+                    <img src="mikki-speid-jUryuTqtsBU-unsplash.jpg" alt="Graham cracker dessert with cream" class="recipe-image">
+                    <figcaption class="recipe-image-caption">
+                        <h3>Graham Cracker Dessert</h3>
+                        <p>A light and crunchy treat layered with creamy goodness.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 RecipeHub. All rights reserved.</p>
+    </footer>
+</body>
+</html>

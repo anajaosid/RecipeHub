@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes - RecipeHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">🍳 RecipeHub</h1>
+            <div class="nav-right">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="recipes.html" class="nav-link active">Recipes</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                </ul>
+                <form class="nav-search" action="recipes.html" method="get">
+                    <input type="search" name="q" placeholder="Search recipes..." aria-label="Search recipes">
+                    <button type="submit" aria-label="Search">🔍</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="recipes-section" id="categories">
+        <div class="container">
+            <h2>Our Recipes</h2>
+            <p class="recipes-hint">Click on a recipe photo to reveal ingredients and instructions.</p>
+
+            <div class="recipe-category">
+                <h3>🥤 Refreshing Drinks</h3>
+                <div class="recipes-grid">
+                    <div class="recipe-card">
+                        <div class="recipe-media">
+                            <img src="laura-chouette-TecD-1MTMiE-unsplash.jpg" alt="Glass of fresh lemonade with lemon slices" class="recipe-photo">
+                        </div>
+                        <div class="recipe-header">
+                            <h4>Classic Lemonade</h4>
+                        </div>
+                        <div class="recipe-content">
+                            <p class="recipe-desc">A timeless refreshing drink with fresh lemons, sugar, and ice-cold water.</p>
+                            <h5>Ingredients:</h5>
+                            <ul>
+                                <li>4 fresh lemons</li>
+                                <li>1 cup sugar</li>
+                                <li>6 cups cold water</li>
+                                <li>Ice cubes</li>
+                                <li>Lemon slices for garnish</li>
+                            </ul>
+                            <h5>Instructions:</h5>
+                            <ol>
+                                <li>Squeeze the juice from the lemons into a pitcher.</li>
+                                <li>In a small bowl, dissolve the sugar in 1 cup of warm water.</li>
+                                <li>Pour the sugar syrup into the pitcher with lemon juice.</li>
+                                <li>Add the remaining cold water and stir well.</li>
+                                <li>Fill glasses with ice, pour in the lemonade, and garnish with lemon slices.</li>
+                            </ol>
+                            <p class="prep-time">⏱️ Prep time: 10 minutes</p>
+                        </div>
+                    </div>
+
+                    <div class="recipe-card">
+                        <div class="recipe-media">
+                            <img src="annie-hatuanh-4kwf4Li08R0-unsplash.jpg" alt="Iced milk tea with tapioca pearls" class="recipe-photo">
+                        </div>
+                        <div class="recipe-header">
+                            <h4>Milk Tea</h4>
+                        </div>
+                        <div class="recipe-content">
+                            <p class="recipe-desc">Creamy and sweet iced milk tea that’s perfect for any time of day.</p>
+                            <h5>Ingredients:</h5>
+                            <ul>
+                                <li>2 black tea bags</li>
+                                <li>1 1/2 cups hot water</li>
+                                <li>1/2 cup milk (or creamer)</li>
+                                <li>2–3 tbsp sugar or syrup</li>
+                                <li>Ice cubes</li>
+                            </ul>
+                            <h5>Instructions:</h5>
+                            <ol>
+                                <li>Steep tea bags in hot water for 5 minutes, then remove.</li>
+                                <li>Stir in sugar while the tea is still warm.</li>
+                                <li>Let the tea cool slightly, then add milk.</li>
+                                <li>Fill a glass with ice and pour the milk tea over it.</li>
+                                <li>Serve chilled and enjoy.</li>
+                            </ol>
+                            <p class="prep-time">⏱️ Prep time: 10 minutes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-category">
+                <h3>🥟 Appetizers & Small Plates</h3>
+                <div class="recipes-grid">
+                    <div class="recipe-card">
+                        <div class="recipe-media">
+                            <img src="pigsinblanket.webp" alt="Golden pigs in a blanket on a platter" class="recipe-photo">
+                        </div>
+                        <div class="recipe-header">
+                            <h4>Pigs in a Blanket</h4>
+                        </div>
+                        <div class="recipe-content">
+                            <p class="recipe-desc">Mini sausages wrapped in golden, flaky pastry—perfect for parties.</p>
+                            <div class="recipe-tags"><span>Appetizer</span><span>Party Food</span></div>
+                            <h5>Ingredients:</h5>
+                            <ul>
+                                <li>1 sheet puff pastry, thawed</li>
+                                <li>20 cocktail sausages</li>
+                                <li>1 egg (for egg wash)</li>
+                                <li>Sesame seeds (optional)</li>
+                            </ul>
+                            <h5>Instructions:</h5>
+                            <ol>
+                                <li>Preheat oven to 400°F (200°C) and line a baking tray.</li>
+                                <li>Cut puff pastry into strips wide enough to wrap each sausage.</li>
+                                <li>Roll each sausage in pastry and place seam-side down on the tray.</li>
+                                <li>Brush with beaten egg and sprinkle with sesame seeds if using.</li>
+                                <li>Bake 12–15 minutes until puffed and golden.</li>
+                            </ol>
+                            <p class="prep-time">⏱️ Prep time: 20 minutes</p>
+                        </div>
+                    </div>
+
+                    <div class="recipe-card">
+                        <div class="recipe-media">
+                            <img src="mikki-speid-jUryuTqtsBU-unsplash.jpg" alt="Graham cracker dessert bars" class="recipe-photo">
+                        </div>
+                        <div class="recipe-header">
+                            <h4>Graham Cracker Dessert Bites</h4>
+                        </div>
+                        <div class="recipe-content">
+                            <p class="recipe-desc">Light, creamy graham cracker bites that work as a sweet appetizer.</p>
+                            <div class="recipe-tags"><span>Appetizer</span><span>Sweet</span></div>
+                            <h5>Ingredients:</h5>
+                            <ul>
+                                <li>2 cups graham cracker crumbs</li>
+                                <li>1/2 cup melted butter</li>
+                                <li>1 package vanilla pudding mix</li>
+                                <li>2 cups cold milk</li>
+                                <li>1 cup whipped cream or topping</li>
+                            </ul>
+                            <h5>Instructions:</h5>
+                            <ol>
+                                <li>Mix graham crumbs with melted butter and press into a small tray.</li>
+                                <li>Whisk pudding mix with cold milk until thickened.</li>
+                                <li>Fold in whipped cream and spread over the crust.</li>
+                                <li>Chill for at least 2 hours, then cut into bite-sized squares.</li>
+                            </ol>
+                            <p class="prep-time">⏱️ Prep time: 20 minutes + chilling</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-category">
+                <h3>🥩 Indulgent Mains</h3>
+                <div class="recipes-grid">
+                    <div class="recipe-card">
+                        <div class="recipe-media">
+                            <img src="premium_photo-1663012872761-33dd73e292cc.jpg" alt="Juicy wagyu steak on a plate" class="recipe-photo">
+                        </div>
+                        <div class="recipe-header">
+                            <h4>Wagyu Steak</h4>
+                        </div>
+                        <div class="recipe-content">
+                            <p class="recipe-desc">Rich, buttery wagyu steak cooked simply to highlight its flavor.</p>
+                            <div class="recipe-tags"><span>Main</span><span>Beef</span></div>
+                            <h5>Ingredients:</h5>
+                            <ul>
+                                <li>1 wagyu steak</li>
+                                <li>Salt and freshly ground pepper</li>
+                                <li>1 tbsp butter</li>
+                                <li>1 clove garlic, smashed</li>
+                                <li>Fresh herbs (optional)</li>
+                            </ul>
+                            <h5>Instructions:</h5>
+                            <ol>
+                                <li>Let steak come to room temperature and pat dry.</li>
+                                <li>Season generously with salt and pepper.</li>
+                                <li>Heat a pan over medium-high heat and add butter and garlic.</li>
+                                <li>Sear steak 2–3 minutes per side, basting with butter.</li>
+                                <li>Rest for 5 minutes, slice, and garnish with herbs if desired.</li>
+                            </ol>
+                            <p class="prep-time">⏱️ Prep time: 25 minutes</p>
+                        </div>
+                    </div>
+
+                    <div class="recipe-card">
+                        <div class="recipe-media">
+                            <img src="eiliv-aceron-O0PynRUpk_Y-unsplash.jpg" alt="Slices of seared tuna on a plate" class="recipe-photo">
+                        </div>
+                        <div class="recipe-header">
+                            <h4>Seared Tuna</h4>
+                        </div>
+                        <div class="recipe-content">
+                            <p class="recipe-desc">Seared tuna steak with a delicate, restaurant-style finish.</p>
+                            <div class="recipe-tags"><span>Main</span><span>Seafood</span></div>
+                            <h5>Ingredients:</h5>
+                            <ul>
+                                <li>2 tuna steaks</li>
+                                <li>2 tbsp soy sauce</li>
+                                <li>1 tbsp sesame oil</li>
+                                <li>Salt and pepper</li>
+                                <li>Sesame seeds for coating (optional)</li>
+                            </ul>
+                            <h5>Instructions:</h5>
+                            <ol>
+                                <li>Pat tuna dry and season with salt and pepper.</li>
+                                <li>Brush with soy sauce and sesame oil; coat with sesame seeds if desired.</li>
+                                <li>Heat a pan over high heat until very hot.</li>
+                                <li>Sear tuna 1–2 minutes per side for rare to medium-rare.</li>
+                                <li>Slice and serve immediately.</li>
+                            </ol>
+                            <p class="prep-time">⏱️ Prep time: 15 minutes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 RecipeHub. All rights reserved.</p>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var cards = Array.prototype.slice.call(document.querySelectorAll('.recipe-card'));
+            var mediaBlocks = document.querySelectorAll('.recipe-card .recipe-media');
+
+            mediaBlocks.forEach(function (media) {
+                var card = media.closest('.recipe-card');
+                if (!card) return;
+
+                media.addEventListener('click', function () {
+                    var isOpen = card.classList.contains('open');
+
+                    if (isOpen) {
+                        // Close current and show all cards again
+                        card.classList.remove('open');
+                        cards.forEach(function (c) {
+                            c.style.display = '';
+                        });
+                        return;
+                    }
+
+                    // Open only this card and hide all others
+                    cards.forEach(function (c) {
+                        c.classList.remove('open');
+                        if (c === card) {
+                            c.style.display = '';
+                        } else {
+                            c.style.display = 'none';
+                        }
+                    });
+
+                    card.classList.add('open');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
